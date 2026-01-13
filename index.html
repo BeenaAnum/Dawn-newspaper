@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home-DAWN.COM</title>
+    <meta
+      name="description"
+      content="Stay updated with the latest news from Pakistan and around the world."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <span id="date"></span>
+      <nav class="top-links">
+        <a href="https://epaper.dawn.com">EPAPER</a>
+        <a href="https://www.dawnnews.tv/watch-live">LIVE TV</a>
+        <a href="https://www.dawnnews.tv">DAWNNEWS URDU</a>
+        <a href="https://images.dawn.com">Images</a>
+        <a href="https://herald.dawn.com">Herald</a>
+        <a href="https://aurora.dawn.com">Aurora</a>
+        <a href="https://cityfm89.com" target="_blank" rel="noreferrer"
+          >CityFM89</a
+        >
+        <a
+          href="https://www.dawn.com/advertise"
+          target="_blank"
+          rel="noreferrer"
+          >Advertise</a
+        >
+        <a href="https://www.dawn.com/events" target="_blank" rel="noreferrer"
+          >Events</a
+        >
+        <a href="https://www.dawn.com/events/supplements">Supplements</a>
+        <a href="http://www.dawn.com/jobs" target="_blank" rel="noreferrer"
+          >Careers</a
+        >
+        <a href="https://obituary.dawn.com" target="_blank" rel="noreferrer"
+          >Obituaries</a
+        >
+      </nav>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Twitter">TW</a>
+        <a href="#" aria-label="Instagram">IG</a>
+      </div>
+    </div>
+
+    <header>
+      <h1 class="logo">DAWN</h1>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Latest</a></li>
+          <li><a href="#">Pakistan</a></li>
+          <li><a href="#">World</a></li>
+          <li><a href="#">Opinion</a></li>
+          <li><a href="#">Sports</a></li>
+        </ul>
+        <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      </nav>
+    </header>
+
+    <div class="breaking-news">
+      <strong>Breaking:</strong>
+      <div class="ticker">
+        <span
+          >FM Dar says ‘Greater Israel’ plan a direct threat to regional peace |
+        Main News Headline Image| More updates coming...</span
+        >
+      </div>
+    </div>
+
+    <section class="main-news">
+      <img
+        src="./image/main-head.png"
+        onmouseover="this.src='./image/main-head2.jpeg'"
+        onmouseout="this.src='./image/main-head.png'"
+        alt="Image"  loading="lazy"
+      />
+      <h2>
+        FM Dar says ‘Greater Israel’ plan a direct threat to regional peace
+      </h2>
+      <p>
+        Pakistan vows to help Arab states safeguard their regional
+        sovereignty....
+      </p>
+    </section>
+
+    <section class="news-grid">
+      <article>
+        <img src="./image/img1.webp" alt="Headline 1" loading="lazy" />
+        <h3>
+          FM Dar says ‘Greater Israel’ plan a direct threat to regional peace
+        </h3>
+        <p>
+          Pakistan vows to help Arab states safeguard their regional sovereignty
+          Deputy Prime Minister and Foreign Minister Ishaq Dar on Monday warned
+          that Israeli Prime Minister Benjamin Netanyahu’s remarks about a
+          “Greater Israel” threatened regional peace and security....
+          <span class="extraText"
+            >Earlier this month, AFP reported that Netanyahu was asked by
+            i24NEWS interviewer Sharon Gal if he subscribed to a “vision” for a
+            Greater Israel, to which he said “absolutely”, adding, “If you ask
+            me what I think, we’re there.” These remarks drew widespread
+            condemnation from the international community, including Pakistan.
+            Last week, Israel’s defence minister approved a plan to conquer Gaza
+            City, while Tel Aviv approved a controversial plan to build an
+            Israeli settlement which would sever the occupied West Bank from
+            East Jerusalem.</span
+          ><a href="#" class="showMsg" onclick="readMore()"
+            ><em>Read more</em></a
+          >
+        </p>
+      </article>
+      <article>
+        <img src="image/head1.png" alt="Headline 2" loading="lazy" />
+        <h3>Why Pakistani students feel unheard — and what can change that</h3>
+        <p>
+          As Pakistan’s campuses swell with a new generation, an invisible gap
+          grows wider — the missing bridge of dialogue between students and
+          those who govern their futures.Across Pakistan’s higher education
+          landscape, an underexplored challenge is quietly taking root...
+          <a
+            href="https://www.dawn.com/news/1930661/why-pakistani-students-feel-unheard-and-what-can-change-that"
+            id="showMsg"
+            ><em>Read more</em></a
+          >
+        </p>
+      </article>
+      <article>
+        <img src="./image/head2.webp" alt="Headline 3" loading="lazy" />
+        <h3>Country’s structural issues, enduring fault lines...</h3>
+        <p>
+          
+          Beyond the short-term. PAKISTAN’S management of the conflict with
+          India, in which it got the better of its adversary, showed how
+          effectively it met the latest external challenge to its security.This
+          generated a surge in national pride and self-confidence.
+          <span class="extraText"
+            >Civil-military relations appear to be smooth and friction-free.
+            Progress has also been made in achieving short-term macroeconomic
+            stability as a result of the government’s measures. The country no
+            longer faces an economic emergency as it did a year ago when it was
+            teetering on the brink of sovereign debt default...</span
+          ><a href="#" class="showMsg" onclick="readMore()"
+            ><em>Read more</em></a
+          >
+        </p>
+        <img
+            src="./image/add1.jpeg"
+            id="disapper"
+            onclick="vanish()"
+            width="300"
+          />
+      </article>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 My News Paper | All Rights Reserved</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
